@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="theme-color"
+      content="#f6efe4"
+    />
+    <meta
+      name="description"
+    />
+    <title>Un regalo para ti ♡</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Un regalo para ti, inicio">
+          <span class="wordmark-flower" aria-hidden="true">✿</span>
+          con cariño
+        </a>
+        <span class="top-note"></span>
+        <span class="top-heart" aria-hidden="true">♡</span>
+      </header>
+
+      <main>
+        <section class="gift-layout" aria-labelledby="gift-title">
+          <div class="intro">
+            <h1 id="gift-title">
+              Espero que te guste ;3;<br />
+              <span>uwu</span><span class="title-heart" aria-hidden="true">♡</span>
+            </h1>
+
+            <div class="note-card">
+              <span class="note-sparkle" aria-hidden="true">✳</span>
+              <p>
+               TKMMM ♡
+              </p>
+              <span class="note-signature">con amor, siempre - v</span>
+            </div>
+
+
+          </div>
+
+          <div class="gift-column">
+            <div class="photo-frame">
+              <div class="frame-topline">
+                <span></span>
+                <span class="frame-date">♡ 01 / 01</span>
+              </div>
+
+              <div class="gift-image-area">
+                <button
+                  class="gift-reveal is-blurred"
+                  id="reveal-gift"
+                  type="button"
+                  aria-label="Toca para revelar tu regalito"
+                  aria-pressed="false"
+                >
+                  <img class="gift-preview" src="CHIWIII.png" alt="" />
+                  <span class="reveal-prompt" id="reveal-prompt">
+                    toca para revelar <span aria-hidden="true">♡</span>
+                  </span>
+                </button>
+              </div>
+
+              <div class="frame-footer">
+                <span>(づ｡◕‿‿◕｡)づ</span>
+                <span></span>
+                <span aria-hidden="true">♡</span>
+              </div>
+            </div>
+            <div class="gift-actions" id="gift-actions" hidden>
+              <a class="download-button" href="CHIWIII.png" download="CHIWIII.png">
+                <span aria-hidden="true">↓</span> Descargar PNG
+              </a>
+              <a
+                class="drive-link"
+                href="https://drive.google.com/drive/folders/1Fxu2tw2AkHbQPkQyHRS_XxoNN3-y310S?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Abrir carpeta en Drive ↗
+              </a>
+            </div>
+            <span class="side-doodle doodle-left" aria-hidden="true">✳</span>
+            <span class="side-doodle doodle-right" aria-hidden="true">♡</span>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="page-footer">
+        <span>We can go gyatt for gyatt</span>
+        <span class="footer-kaomoji">( ˘͈ ᵕ ˘͈♡)</span>
+        <span>Fuck that, we can go rizz for rizz</span>
+      </footer>
+    </div>
+
+    <script>
+      const revealButton = document.querySelector("#reveal-gift");
+      const revealPrompt = document.querySelector("#reveal-prompt");
+      const giftActions = document.querySelector("#gift-actions");
+
+      revealButton.addEventListener("click", () => {
+        if (!revealButton.classList.contains("is-blurred")) return;
+
+        revealButton.classList.remove("is-blurred");
+        revealButton.setAttribute("aria-pressed", "true");
+        revealButton.setAttribute("aria-label", "Regalo revelado");
+        revealPrompt.hidden = true;
+        giftActions.hidden = false;
+      });
+    </script>
+  </body>
+</html>
